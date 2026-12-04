@@ -1,0 +1,256 @@
+[
+  {
+    "provenance": "original_editorial",
+    "field_permissions": {
+      "event_id": "allowed",
+      "event_date": "allowed",
+      "neutral_title": "allowed",
+      "overview": "allowed",
+      "generation_level": "allowed",
+      "region": "allowed",
+      "reviewed_on": "allowed",
+      "verification_limitations": "allowed"
+    },
+    "event_id": "editorial_israel_unity_20261129",
+    "event_date": "2026-11-29",
+    "neutral_title": "네타냐후·아이젠코트, 이스라엘 통합정부 구성 논의",
+    "overview": "알자지라와 액시오스는 베냐민 네타냐후 이스라엘 총리와 가디 아이젠코트가 통합정부 구성을 논의하기 위해 만났다고 보도했습니다.",
+    "generation_level": 0,
+    "region": "이스라엘",
+    "reviewed_on": "2026-11-30",
+    "verification_limitations": [
+      "공개 보도 2건에서 회동을 다뤘습니다. 각 매체가 회동 사실을 어떤 독립 원천에서 확인했는지는 검증되지 않았습니다."
+    ],
+    "sources": [
+      {
+        "provenance": "direct_reference",
+        "field_permissions": {
+          "name": "allowed",
+          "country": "allowed",
+          "date": "allowed",
+          "url": "allowed",
+          "origin": "allowed",
+          "kind": "allowed",
+          "scope": "allowed",
+          "emphasis": "allowed",
+          "terms_url": "allowed",
+          "supports_brief": "allowed"
+        },
+        "name": "Al Jazeera",
+        "country": "카타르",
+        "date": "2026-11-29",
+        "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government",
+        "origin": "자사 보도와 인터뷰. 회동 사실의 원천 독립성은 미확인",
+        "kind": "press",
+        "scope": "공개 보도의 취재 범위에 대한 편집 메모",
+        "emphasis": "통합정부 협상 전망과 아이젠코트 측의 정치적 선택에 초점을 맞췄습니다.",
+        "terms_url": "https://terms.aljazeera.net/",
+        "supports_brief": false
+      },
+      {
+        "provenance": "direct_reference",
+        "field_permissions": {
+          "name": "allowed",
+          "country": "allowed",
+          "date": "allowed",
+          "url": "allowed",
+          "origin": "allowed",
+          "kind": "allowed",
+          "scope": "allowed",
+          "emphasis": "allowed",
+          "terms_url": "allowed",
+          "supports_brief": "allowed"
+        },
+        "name": "Axios",
+        "country": "미국",
+        "date": "2026-11-30",
+        "url": "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government",
+        "origin": "트럼프 전화 인터뷰. 회동 사실의 원천 독립성은 미확인",
+        "kind": "press",
+        "scope": "공개 보도의 취재 범위에 대한 편집 메모",
+        "emphasis": "트럼프의 이란 관련 발언과 차기 이스라엘 정부 구성의 맥락을 살폈습니다.",
+        "terms_url": "https://legal.axios.com/terms-of-use",
+        "supports_brief": false
+      }
+    ]
+  },
+  {
+    "provenance": "original_editorial",
+    "field_permissions": {
+      "event_id": "allowed",
+      "event_date": "allowed",
+      "neutral_title": "allowed",
+      "overview": "allowed",
+      "generation_level": "allowed",
+      "region": "allowed",
+      "reviewed_on": "allowed",
+      "verification_limitations": "allowed",
+      "neutral_brief": "allowed"
+    },
+    "event_id": "editorial_gaza_flood_response_20261126",
+    "event_date": "2026-11-26",
+    "neutral_title": "가자 피란민 시설 침수 위험에 배수·쉼터 보강",
+    "overview": "유엔 인도주의업무조정국(OCHA)은 가자지구의 구호 단체들이 겨울철 침수에 대비해 배수로를 정비하고 임시 거처를 보강했다고 보고했습니다.",
+    "generation_level": 1,
+    "region": "팔레스타인 · 가자지구",
+    "reviewed_on": "2026-11-30",
+    "verification_limitations": [
+      "지원 규모는 OCHA와 협력 기관의 집계입니다. 별도 보도는 침수 위험을 다루며 이 지원 수치를 독립 확인하지 않습니다."
+    ],
+    "neutral_brief": "OCHA의 11월 26일 상황보고에 따르면, 17~23일 구호 단체들은 가자지구 1만 780가구에 쉼터와 생활용품을 지원했습니다. 침수 위험 지역에서는 배수로를 정비하고 모래주머니와 차수 시설을 설치했습니다. 이 수치는 보고 기간에 지원을 받은 가구를 집계한 것입니다.",
+    "sources": [
+      {
+        "provenance": "direct_reference",
+        "field_permissions": {
+          "name": "allowed",
+          "date": "allowed",
+          "url": "allowed",
+          "origin": "allowed",
+          "kind": "allowed",
+          "scope": "allowed",
+          "emphasis": "allowed",
+          "terms_url": "allowed",
+          "supports_brief": "allowed"
+        },
+        "name": "유엔 인도주의업무조정국(OCHA)",
+        "date": "2026-11-26",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026",
+        "origin": "OCHA와 구호 활동 협력 기관의 집계",
+        "kind": "official",
+        "scope": "공식 발표에서 확인한 사실관계와 발표 주체의 설명",
+        "emphasis": "실제로 전달된 지원과 배수 정비 작업을 집계했습니다.",
+        "terms_url": "https://www.un.org/en/about-us/terms-of-use/",
+        "supports_brief": true
+      },
+      {
+        "provenance": "direct_reference",
+        "field_permissions": {
+          "name": "allowed",
+          "country": "allowed",
+          "date": "allowed",
+          "url": "allowed",
+          "origin": "allowed",
+          "kind": "allowed",
+          "scope": "allowed",
+          "emphasis": "allowed",
+          "terms_url": "allowed",
+          "supports_brief": "allowed"
+        },
+        "name": "Al Jazeera",
+        "country": "카타르",
+        "date": "2026-11-25",
+        "url": "https://www.aljazeera.com/news/2026/11/25/winter-rains-threaten-1000-gaza-shelter-sites-councils-warn",
+        "origin": "가자지구 지방자치단체 연합의 경고를 인용",
+        "kind": "press",
+        "scope": "공개 보도의 취재 범위에 대한 편집 메모",
+        "emphasis": "지방자치단체가 경고한 침수 위험과 배수 장비 부족에 주목했습니다.",
+        "terms_url": "https://terms.aljazeera.net/",
+        "supports_brief": false
+      }
+    ]
+  },
+  {
+    "provenance": "original_editorial",
+    "field_permissions": {
+      "event_id": "allowed",
+      "event_date": "allowed",
+      "neutral_title": "allowed",
+      "overview": "allowed",
+      "generation_level": "allowed",
+      "region": "allowed",
+      "reviewed_on": "allowed",
+      "verification_limitations": "allowed",
+      "neutral_brief": "allowed"
+    },
+    "event_id": "editorial_south_lebanon_unifil_20261120",
+    "event_date": "2026-11-20",
+    "neutral_title": "유엔 평화유지군, 남부 레바논 주민의 안전 우려 보고",
+    "overview": "유엔 레바논 평화유지군(UNIFIL)은 남부 레바논에서 군사 활동이 이어져 주민들이 어려움을 겪고 있다고 밝혔습니다.",
+    "generation_level": 1,
+    "region": "레바논 남부",
+    "reviewed_on": "2026-11-30",
+    "verification_limitations": [
+      "UNIFIL의 설명에 귀속합니다. 군사 활동별 경위와 당사자 주장은 독립 교차검증되지 않았습니다."
+    ],
+    "neutral_brief": "UNIFIL은 11월 20일 남부 레바논의 군사 활동이 여전히 민간인에게 영향을 미친다고 밝혔습니다. 평화유지군은 임기가 12월 31일 종료될 예정인 가운데 현지 활동을 계속하고 있다고 설명했습니다.",
+    "sources": [
+      {
+        "provenance": "direct_reference",
+        "field_permissions": {
+          "name": "allowed",
+          "date": "allowed",
+          "url": "allowed",
+          "origin": "allowed",
+          "kind": "allowed",
+          "scope": "allowed",
+          "emphasis": "allowed",
+          "terms_url": "allowed",
+          "supports_brief": "allowed"
+        },
+        "name": "유엔 레바논 평화유지군(UNIFIL)",
+        "date": "2026-11-20",
+        "url": "https://unifil.unmissions.org/en/node/137577",
+        "origin": "UNIFIL 현지 활동 보고",
+        "kind": "official",
+        "scope": "공식 발표에서 확인한 사실관계와 발표 주체의 설명",
+        "emphasis": "민간인 안전과 평화유지군의 임기 종료를 앞둔 활동을 함께 설명했습니다.",
+        "terms_url": "https://www.un.org/en/about-us/terms-of-use/",
+        "supports_brief": true
+      }
+    ]
+  },
+  {
+    "provenance": "original_editorial",
+    "field_permissions": {
+      "event_id": "allowed",
+      "event_date": "allowed",
+      "neutral_title": "allowed",
+      "overview": "allowed",
+      "generation_level": "allowed",
+      "region": "allowed",
+      "reviewed_on": "allowed",
+      "verification_limitations": "allowed",
+      "neutral_brief": "allowed",
+      "brief_method": "allowed"
+    },
+    "event_id": "editorial_eu_uk_gaza_20261120",
+    "event_date": "2026-11-20",
+    "neutral_title": "EU·영국 정상회의서 가자지구 구호·재건 공조 논의",
+    "overview": "EU와 영국 정상은 브뤼셀 정상회의에서 가자지구 인도적 지원과 복구·재건의 국제 공조 필요성을 밝혔습니다.",
+    "generation_level": 1,
+    "region": "팔레스타인 · 가자지구",
+    "reviewed_on": "2026-11-30",
+    "verification_limitations": [
+      "회의 결과문에서 외교적 입장은 확인됩니다. 후속 집행과 가자지구 현장의 변화에 관한 근거는 이 기록에 포함되지 않습니다."
+    ],
+    "sources": [
+      {
+        "provenance": "direct_reference",
+        "field_permissions": {
+          "name": "allowed",
+          "date": "allowed",
+          "url": "allowed",
+          "origin": "allowed",
+          "kind": "allowed",
+          "scope": "allowed",
+          "emphasis": "allowed",
+          "terms_url": "allowed",
+          "credit": "allowed",
+          "supports_brief": "allowed"
+        },
+        "name": "유럽이사회(Consilium)",
+        "date": "2026-11-20",
+        "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/11/20/",
+        "origin": "EU·영국 정상회의 결과",
+        "kind": "official",
+        "scope": "공식 발표에서 확인한 사실관계와 발표 주체의 설명",
+        "emphasis": "회의 결과문은 구호·복구·재건을 위한 국제 공조 요구를 담았습니다.",
+        "terms_url": "https://www.consilium.europa.eu/en/about-site/copyright/",
+        "credit": "© European Union, 2026 · 유럽이사회(Consilium) 회의 결과의 한국어 편집 요약",
+        "supports_brief": true
+      }
+    ],
+    "neutral_brief": "유럽이사회에 따르면, EU와 영국 정상은 11월 20일 브뤼셀에서 가자지구 구호·복구·재건을 위한 국제 공조를 촉구했습니다.\n유럽이사회는 양측 정상이 가자지구 지원을 위한 Team Gaza 이니셔티브를 환영했다고 밝혔습니다.",
+    "brief_method": "실제 사건 · 근거 검색 도구 + gpt-5.4-mini 구조화 계획 + 인용 검증"
+  }
+]

@@ -1,0 +1,631 @@
+{
+  "project_title": "LLM 기반 다국가·다언론 뉴스 비교 및 중립적 정보 제공 에이전트 — 중동 분쟁 뉴스를 중심으로",
+  "selection_notes": [
+    "Country denotes configured publisher context, not article location, political neutrality, or independent evidence.",
+    "Political orientation and independence remain unknown; official/state-linked services are explicitly labeled.",
+    "Alternative candidates are a research shortlist, not verified collection endpoints."
+  ],
+  "sources": [
+    {
+      "source_id": "toi",
+      "name": "The Times of Israel",
+      "country": "Israel",
+      "domain": "timesofisrael.com",
+      "homepage": "https://www.timesofisrael.com/",
+      "enabled": true,
+      "role": "event_discovery",
+      "language": "en",
+      "source_type": "news_publisher",
+      "selection_priority": "primary",
+      "political_orientation": "unknown",
+      "editorial_independence": "unknown",
+      "selection_reason": "English Middle East coverage candidate; access and licensing tested separately.",
+      "selection_evidence_urls": [
+        "https://www.timesofisrael.com/"
+      ],
+      "feed_urls": [
+        "https://www.timesofisrael.com/feed/"
+      ],
+      "endpoint_domains": [
+        "timesofisrael.com"
+      ],
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "rss_description_permission": "unknown",
+      "terms_url": "https://www.timesofisrael.com/terms/"
+    },
+    {
+      "source_id": "jpost",
+      "name": "The Jerusalem Post",
+      "country": "Israel",
+      "domain": "jpost.com",
+      "homepage": "https://www.jpost.com/",
+      "enabled": true,
+      "role": "event_discovery",
+      "language": "en",
+      "source_type": "news_publisher",
+      "selection_priority": "primary",
+      "political_orientation": "unknown",
+      "editorial_independence": "unknown",
+      "selection_reason": "Official RSS directory and terms explicitly allow RSS-fed applications; permission limited to supplied feed content, not full website articles.",
+      "selection_evidence_urls": [
+        "https://www.jpost.com/rss",
+        "https://www.jpost.com/landedpages/termsofservice.aspx"
+      ],
+      "feed_urls": [
+        "https://www.jpost.com/rss/rssfeedsmiddleeastnews.aspx"
+      ],
+      "endpoint_domains": [
+        "jpost.com"
+      ],
+      "processing_permission": "unknown",
+      "storage_permission": "allowed",
+      "external_api_permission": "unknown",
+      "rss_description_permission": "allowed",
+      "terms_url": "https://www.jpost.com/landedpages/termsofservice.aspx"
+    },
+    {
+      "source_id": "ynet",
+      "name": "Ynetnews",
+      "country": "Israel",
+      "domain": "ynetnews.com",
+      "homepage": "https://www.ynetnews.com/",
+      "enabled": false,
+      "role": "event_discovery",
+      "language": "en",
+      "source_type": "news_publisher",
+      "selection_priority": "alternative",
+      "political_orientation": "unknown",
+      "editorial_independence": "unknown",
+      "selection_reason": "English Middle East coverage candidate; access and licensing tested separately.",
+      "selection_evidence_urls": [
+        "https://www.ynetnews.com/"
+      ],
+      "feed_urls": [],
+      "endpoint_domains": [
+        "ynetnews.com"
+      ],
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "rss_description_permission": "unknown"
+    },
+    {
+      "source_id": "haaretz",
+      "name": "Haaretz English",
+      "country": "Israel",
+      "domain": "haaretz.com",
+      "homepage": "https://www.haaretz.com/",
+      "enabled": false,
+      "role": "event_discovery",
+      "language": "en",
+      "source_type": "news_publisher",
+      "selection_priority": "alternative",
+      "political_orientation": "unknown",
+      "editorial_independence": "unknown",
+      "selection_reason": "English coverage alternative; subscription constraints and reuse rights unverified.",
+      "selection_evidence_urls": [
+        "https://www.haaretz.com/"
+      ],
+      "feed_urls": [],
+      "endpoint_domains": [
+        "haaretz.com"
+      ],
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "rss_description_permission": "unknown"
+    },
+    {
+      "source_id": "hill",
+      "name": "The Hill",
+      "country": "United States",
+      "domain": "thehill.com",
+      "homepage": "https://thehill.com/",
+      "enabled": true,
+      "role": "event_discovery",
+      "language": "en",
+      "source_type": "news_publisher",
+      "selection_priority": "primary",
+      "political_orientation": "unknown",
+      "editorial_independence": "unknown",
+      "selection_reason": "English Middle East coverage candidate; access and licensing tested separately.",
+      "selection_evidence_urls": [
+        "https://thehill.com/"
+      ],
+      "feed_urls": [],
+      "endpoint_domains": [
+        "thehill.com"
+      ],
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "rss_description_permission": "unknown"
+    },
+    {
+      "source_id": "npr",
+      "name": "NPR",
+      "country": "United States",
+      "domain": "npr.org",
+      "homepage": "https://www.npr.org/",
+      "enabled": true,
+      "role": "event_discovery",
+      "language": "en",
+      "source_type": "news_publisher",
+      "selection_priority": "primary",
+      "political_orientation": "unknown",
+      "editorial_independence": "unknown",
+      "selection_reason": "English Middle East coverage candidate; access and licensing tested separately.",
+      "selection_evidence_urls": [
+        "https://www.npr.org/"
+      ],
+      "feed_urls": [
+        "https://feeds.npr.org/1004/rss.xml"
+      ],
+      "endpoint_domains": [
+        "npr.org"
+      ],
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "rss_description_permission": "unknown"
+    },
+    {
+      "source_id": "pbs",
+      "name": "PBS NewsHour",
+      "country": "United States",
+      "domain": "pbs.org",
+      "homepage": "https://www.pbs.org/newshour/",
+      "enabled": false,
+      "role": "event_discovery",
+      "language": "en",
+      "source_type": "news_publisher",
+      "selection_priority": "alternative",
+      "political_orientation": "unknown",
+      "editorial_independence": "unknown",
+      "selection_reason": "English Middle East coverage candidate; access and licensing tested separately.",
+      "selection_evidence_urls": [
+        "https://www.pbs.org/newshour/"
+      ],
+      "feed_urls": [],
+      "endpoint_domains": [
+        "pbs.org"
+      ],
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "rss_description_permission": "unknown"
+    },
+    {
+      "source_id": "wafa",
+      "name": "WAFA",
+      "country": "Palestine",
+      "domain": "wafa.ps",
+      "homepage": "https://english.wafa.ps/",
+      "enabled": true,
+      "role": "event_discovery",
+      "language": "en",
+      "source_type": "government_official_news_agency",
+      "selection_priority": "primary",
+      "political_orientation": "unknown",
+      "editorial_independence": "unknown",
+      "selection_reason": "Palestinian official agency; not classified as independent or centrist.",
+      "selection_evidence_urls": [
+        "https://english.wafa.ps/"
+      ],
+      "feed_urls": [],
+      "endpoint_domains": [
+        "wafa.ps"
+      ],
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "rss_description_permission": "unknown",
+      "article_url_pattern": "/Pages/Details/\\d+",
+      "timezone": "Asia/Hebron",
+      "terms_url": "https://english.wafa.ps/"
+    },
+    {
+      "source_id": "maan",
+      "name": "Ma’an News Agency",
+      "country": "Palestine",
+      "domain": "maannews.net",
+      "homepage": "https://www.maannews.net/",
+      "enabled": false,
+      "role": "event_discovery",
+      "language": "ar",
+      "source_type": "news_publisher",
+      "selection_priority": "alternative",
+      "political_orientation": "unknown",
+      "editorial_independence": "unknown",
+      "selection_reason": "Alternative Palestinian outlet; English feed not confirmed, Arabic homepage and access need review.",
+      "selection_evidence_urls": [
+        "https://www.maannews.net/"
+      ],
+      "feed_urls": [],
+      "endpoint_domains": [
+        "maannews.net"
+      ],
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "rss_description_permission": "unknown"
+    },
+    {
+      "source_id": "quds",
+      "name": "Quds News Network",
+      "country": "Palestine",
+      "domain": "qudsnen.co",
+      "homepage": "https://qudsnen.co/",
+      "enabled": false,
+      "role": "event_discovery",
+      "language": "en",
+      "source_type": "news_publisher",
+      "selection_priority": "alternative",
+      "political_orientation": "unknown",
+      "editorial_independence": "unknown",
+      "selection_reason": "English Palestinian-focus alternative; editorial independence, operating location and reuse rights require verification.",
+      "selection_evidence_urls": [
+        "https://qudsnen.co/"
+      ],
+      "feed_urls": [],
+      "endpoint_domains": [
+        "qudsnen.co"
+      ],
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "rss_description_permission": "unknown"
+    },
+    {
+      "source_id": "arab",
+      "name": "Arab News",
+      "country": "Saudi Arabia",
+      "domain": "arabnews.com",
+      "homepage": "https://www.arabnews.com/",
+      "enabled": true,
+      "role": "event_discovery",
+      "language": "en",
+      "source_type": "news_publisher",
+      "selection_priority": "primary",
+      "political_orientation": "unknown",
+      "editorial_independence": "unknown",
+      "selection_reason": "English Middle East coverage candidate; access and licensing tested separately.",
+      "selection_evidence_urls": [
+        "https://www.arabnews.com/"
+      ],
+      "feed_urls": [],
+      "endpoint_domains": [
+        "arabnews.com"
+      ],
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "rss_description_permission": "unknown",
+      "article_url_pattern": "/node/\\d+/",
+      "terms_url": "https://www.arabnews.com/node/51204"
+    },
+    {
+      "source_id": "saudi_gazette",
+      "name": "Saudi Gazette",
+      "country": "Saudi Arabia",
+      "domain": "saudigazette.com.sa",
+      "homepage": "https://saudigazette.com.sa/",
+      "enabled": false,
+      "role": "event_discovery",
+      "language": "en",
+      "source_type": "news_publisher",
+      "selection_priority": "alternative",
+      "political_orientation": "unknown",
+      "editorial_independence": "unknown",
+      "selection_reason": "English Saudi alternative with public news listing; reuse rights and dates require verification.",
+      "selection_evidence_urls": [
+        "https://saudigazette.com.sa/"
+      ],
+      "feed_urls": [],
+      "endpoint_domains": [
+        "saudigazette.com.sa"
+      ],
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "rss_description_permission": "unknown"
+    },
+    {
+      "source_id": "hurriyet",
+      "name": "Hürriyet Daily News",
+      "country": "Turkey",
+      "domain": "hurriyetdailynews.com",
+      "homepage": "https://www.hurriyetdailynews.com/",
+      "enabled": true,
+      "role": "event_discovery",
+      "language": "en",
+      "source_type": "news_publisher",
+      "selection_priority": "primary",
+      "political_orientation": "unknown",
+      "editorial_independence": "unknown",
+      "selection_reason": "English Middle East coverage candidate; access and licensing tested separately.",
+      "selection_evidence_urls": [
+        "https://www.hurriyetdailynews.com/"
+      ],
+      "feed_urls": [],
+      "endpoint_domains": [
+        "hurriyetdailynews.com"
+      ],
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "rss_description_permission": "unknown",
+      "article_url_pattern": "-\\d{5,}$",
+      "timezone": "Europe/Istanbul"
+    },
+    {
+      "source_id": "anadolu",
+      "name": "Anadolu Agency",
+      "country": "Turkey",
+      "domain": "aa.com.tr",
+      "homepage": "https://www.aa.com.tr/en",
+      "enabled": true,
+      "role": "event_discovery",
+      "language": "en",
+      "source_type": "news_agency_state_linked",
+      "selection_priority": "primary",
+      "political_orientation": "unknown",
+      "editorial_independence": "unknown",
+      "selection_reason": "English agency with official RSS; state links recorded, independence not inferred.",
+      "selection_evidence_urls": [
+        "https://www.aa.com.tr/en"
+      ],
+      "feed_urls": [
+        "https://www.aa.com.tr/en/rss/default?cat=world"
+      ],
+      "endpoint_domains": [
+        "aa.com.tr"
+      ],
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "rss_description_permission": "unknown"
+    },
+    {
+      "source_id": "daily_sabah",
+      "name": "Daily Sabah",
+      "country": "Turkey",
+      "domain": "dailysabah.com",
+      "homepage": "https://www.dailysabah.com/",
+      "enabled": false,
+      "role": "event_discovery",
+      "language": "en",
+      "source_type": "news_publisher",
+      "selection_priority": "alternative",
+      "political_orientation": "unknown",
+      "editorial_independence": "unknown",
+      "selection_reason": "English Middle East coverage candidate; access and licensing tested separately.",
+      "selection_evidence_urls": [
+        "https://www.dailysabah.com/"
+      ],
+      "feed_urls": [],
+      "endpoint_domains": [
+        "dailysabah.com"
+      ],
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "rss_description_permission": "unknown"
+    },
+    {
+      "source_id": "trt",
+      "name": "TRT World",
+      "country": "Turkey",
+      "domain": "trtworld.com",
+      "homepage": "https://www.trtworld.com/",
+      "enabled": false,
+      "role": "event_discovery",
+      "language": "en",
+      "source_type": "public_broadcaster_state_linked",
+      "selection_priority": "alternative",
+      "political_orientation": "unknown",
+      "editorial_independence": "unknown",
+      "selection_reason": "English Middle East coverage candidate; access and licensing tested separately.",
+      "selection_evidence_urls": [
+        "https://www.trtworld.com/"
+      ],
+      "feed_urls": [],
+      "endpoint_domains": [
+        "trtworld.com"
+      ],
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "rss_description_permission": "unknown"
+    },
+    {
+      "source_id": "bbc",
+      "name": "BBC News",
+      "country": "United Kingdom",
+      "domain": "bbc.co.uk",
+      "homepage": "https://www.bbc.com/news",
+      "enabled": true,
+      "role": "event_discovery",
+      "language": "en",
+      "source_type": "public_service_broadcaster",
+      "selection_priority": "additional_country",
+      "political_orientation": "unknown",
+      "editorial_independence": "unknown",
+      "selection_reason": "English Middle East coverage candidate; access and licensing tested separately.",
+      "selection_evidence_urls": [
+        "https://www.bbc.com/news"
+      ],
+      "feed_urls": [
+        "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml"
+      ],
+      "endpoint_domains": [
+        "bbc.co.uk",
+        "bbc.com",
+        "bbci.co.uk"
+      ],
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "rss_description_permission": "unknown",
+      "article_domains": [
+        "bbc.co.uk",
+        "bbc.com"
+      ]
+    },
+    {
+      "source_id": "aljazeera",
+      "name": "Al Jazeera English",
+      "country": "Qatar",
+      "domain": "aljazeera.com",
+      "homepage": "https://www.aljazeera.com/",
+      "enabled": true,
+      "role": "event_discovery",
+      "language": "en",
+      "source_type": "publicly_funded_broadcaster",
+      "selection_priority": "additional_country",
+      "political_orientation": "unknown",
+      "editorial_independence": "unknown",
+      "selection_reason": "English Middle East coverage candidate; access and licensing tested separately.",
+      "selection_evidence_urls": [
+        "https://www.aljazeera.com/"
+      ],
+      "feed_urls": [
+        "https://www.aljazeera.com/xml/rss/all.xml"
+      ],
+      "endpoint_domains": [
+        "aljazeera.com"
+      ],
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "rss_description_permission": "unknown"
+    },
+    {
+      "source_id": "reuters",
+      "name": "Reuters",
+      "country": "United Kingdom",
+      "domain": "reuters.com",
+      "homepage": "https://www.reuters.com/",
+      "enabled": false,
+      "role": "cross_verification",
+      "language": "en",
+      "source_type": "international_wire_agency",
+      "selection_priority": "reserved_cross_verification",
+      "political_orientation": "unknown",
+      "editorial_independence": "unknown",
+      "selection_reason": "English Middle East coverage candidate; access and licensing tested separately.",
+      "selection_evidence_urls": [
+        "https://www.reuters.com/"
+      ],
+      "feed_urls": [],
+      "endpoint_domains": [
+        "reuters.com"
+      ],
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "rss_description_permission": "unknown"
+    },
+    {
+      "source_id": "ap",
+      "name": "Associated Press",
+      "country": "United States",
+      "domain": "apnews.com",
+      "homepage": "https://www.apnews.com/",
+      "enabled": false,
+      "role": "cross_verification",
+      "language": "en",
+      "source_type": "international_wire_agency",
+      "selection_priority": "reserved_cross_verification",
+      "political_orientation": "unknown",
+      "editorial_independence": "unknown",
+      "selection_reason": "English Middle East coverage candidate; access and licensing tested separately.",
+      "selection_evidence_urls": [
+        "https://www.apnews.com/"
+      ],
+      "feed_urls": [],
+      "endpoint_domains": [
+        "apnews.com"
+      ],
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "rss_description_permission": "unknown"
+    }
+  ],
+  "collection": {
+    "days": 7,
+    "max_days": 30,
+    "max_articles_per_source": 20,
+    "target_articles": 50,
+    "minimum_countries": 3,
+    "max_tavily_requests": 10,
+    "max_openai_requests": 5,
+    "automatic_retries": 0,
+    "topic_keywords": [
+      "Middle East",
+      "Gaza",
+      "Israel",
+      "Israeli",
+      "Palestine",
+      "Palestinian",
+      "Lebanon",
+      "Lebanese",
+      "Iran",
+      "Iranian",
+      "Syria",
+      "Syrian",
+      "Yemen",
+      "Yemeni",
+      "Red Sea",
+      "Houthi",
+      "Hezbollah",
+      "Hamas",
+      "ceasefire",
+      "humanitarian aid",
+      "regional security",
+      "West Bank",
+      "Saudi Arabia",
+      "Hormuz"
+    ],
+    "conflict_keywords": [
+      "war",
+      "conflict",
+      "attack",
+      "strike",
+      "killed",
+      "troops",
+      "missile",
+      "ceasefire",
+      "hostage",
+      "aid",
+      "military",
+      "security",
+      "peace",
+      "diplomat",
+      "talks",
+      "sanction",
+      "nuclear",
+      "government",
+      "coalition",
+      "Hamas",
+      "Houthi",
+      "Hezbollah",
+      "Palestinian",
+      "Israeli",
+      "Gaza",
+      "settler"
+    ],
+    "excluded_article_types": [
+      "opinion",
+      "column",
+      "blog",
+      "pdf",
+      "video",
+      "homepage",
+      "liveblog"
+    ]
+  }
+}

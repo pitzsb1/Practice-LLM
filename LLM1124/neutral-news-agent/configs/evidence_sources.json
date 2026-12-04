@@ -1,0 +1,358 @@
+{
+  "reviewed_date": "2026-11-30",
+  "sources": [
+    {
+      "source_id": "un_news",
+      "name": "UN News",
+      "domain": "news.un.org",
+      "homepage": "https://news.un.org/",
+      "source_type": "International Organization Report",
+      "country": null,
+      "routes": [
+        "humanitarian"
+      ],
+      "collection_method": "official_metadata_then_permission_gated_document",
+      "terms_url": "https://www.un.org/en/about-us/terms-of-use",
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "political_neutrality": "not_assumed",
+      "access_status": "untested",
+      "independence_status": "unknown",
+      "origin_group": "un_news",
+      "accessibility_review": {
+        "source_id": "un_news",
+        "source_name": "UN News",
+        "url": "https://news.un.org/",
+        "status": "robots_disallowed_or_unverified",
+        "content_rights": "unknown"
+      }
+    },
+    {
+      "source_id": "ocha",
+      "name": "UN OCHA",
+      "domain": "www.unocha.org",
+      "homepage": "https://www.unocha.org/",
+      "source_type": "International Organization Report",
+      "country": null,
+      "routes": [
+        "humanitarian"
+      ],
+      "collection_method": "official_metadata_then_permission_gated_document",
+      "terms_url": "https://www.unocha.org/",
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "political_neutrality": "not_assumed",
+      "access_status": "untested",
+      "independence_status": "unknown",
+      "origin_group": "ocha",
+      "accessibility_review": {
+        "source_id": "ocha",
+        "source_name": "UN OCHA",
+        "url": "https://www.unocha.org/",
+        "status": "head_only_no_content_license_implied",
+        "content_rights": "unknown",
+        "http_status": 200
+      }
+    },
+    {
+      "source_id": "reliefweb",
+      "name": "ReliefWeb / original publishers",
+      "domain": "reliefweb.int",
+      "homepage": "https://reliefweb.int/",
+      "source_type": "Humanitarian Organization Report",
+      "country": null,
+      "routes": [
+        "humanitarian"
+      ],
+      "collection_method": "official_metadata_then_permission_gated_document",
+      "terms_url": "https://reliefweb.int/terms-conditions",
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "political_neutrality": "not_assumed",
+      "access_status": "untested",
+      "independence_status": "unknown",
+      "origin_group": "reliefweb",
+      "accessibility_review": {
+        "source_id": "reliefweb",
+        "source_name": "ReliefWeb / original publishers",
+        "url": "https://reliefweb.int/",
+        "status": "head_only_no_content_license_implied",
+        "content_rights": "unknown",
+        "http_status": 200
+      }
+    },
+    {
+      "source_id": "who",
+      "name": "WHO",
+      "domain": "www.who.int",
+      "homepage": "https://www.who.int/",
+      "source_type": "International Organization Report",
+      "country": null,
+      "routes": [
+        "humanitarian"
+      ],
+      "collection_method": "official_metadata_then_permission_gated_document",
+      "terms_url": "https://www.who.int/about/policies/publishing/copyright",
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "political_neutrality": "not_assumed",
+      "access_status": "untested",
+      "independence_status": "unknown",
+      "origin_group": "who",
+      "accessibility_review": {
+        "source_id": "who",
+        "source_name": "WHO",
+        "url": "https://www.who.int/",
+        "status": "head_only_no_content_license_implied",
+        "content_rights": "unknown",
+        "http_status": 200
+      }
+    },
+    {
+      "source_id": "icrc",
+      "name": "ICRC",
+      "domain": "www.icrc.org",
+      "homepage": "https://www.icrc.org/",
+      "source_type": "Humanitarian Organization Report",
+      "country": null,
+      "routes": [
+        "humanitarian"
+      ],
+      "collection_method": "official_metadata_then_permission_gated_document",
+      "terms_url": "https://www.icrc.org/",
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "political_neutrality": "not_assumed",
+      "access_status": "untested",
+      "independence_status": "unknown",
+      "origin_group": "icrc",
+      "accessibility_review": {
+        "source_id": "icrc",
+        "source_name": "ICRC",
+        "url": "https://www.icrc.org/",
+        "status": "head_only_no_content_license_implied",
+        "content_rights": "unknown",
+        "http_status": 301
+      }
+    },
+    {
+      "source_id": "pakistan_mofa",
+      "name": "Pakistan Ministry of Foreign Affairs",
+      "domain": "mofa.gov.pk",
+      "homepage": "https://mofa.gov.pk/",
+      "source_type": "Government Statement",
+      "country": "Pakistan",
+      "routes": [
+        "government_military"
+      ],
+      "collection_method": "official_metadata_then_permission_gated_document",
+      "terms_url": "https://mofa.gov.pk/",
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "political_neutrality": "not_assumed",
+      "access_status": "untested",
+      "independence_status": "unknown",
+      "origin_group": "pakistan_mofa",
+      "accessibility_review": {
+        "source_id": "pakistan_mofa",
+        "source_name": "Pakistan Ministry of Foreign Affairs",
+        "url": "https://mofa.gov.pk/",
+        "status": "robots_disallowed_or_unverified",
+        "content_rights": "unknown"
+      }
+    },
+    {
+      "source_id": "pakistan_ispr",
+      "name": "Pakistan ISPR",
+      "domain": "ispr.gov.pk",
+      "homepage": "https://ispr.gov.pk/",
+      "source_type": "Government Statement",
+      "country": "Pakistan",
+      "routes": [
+        "government_military"
+      ],
+      "collection_method": "official_metadata_then_permission_gated_document",
+      "terms_url": "https://ispr.gov.pk/",
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "political_neutrality": "not_assumed",
+      "access_status": "untested",
+      "independence_status": "unknown",
+      "origin_group": "pakistan_ispr",
+      "accessibility_review": {
+        "source_id": "pakistan_ispr",
+        "source_name": "Pakistan ISPR",
+        "url": "https://ispr.gov.pk/",
+        "status": "robots_disallowed_or_unverified",
+        "content_rights": "unknown"
+      }
+    },
+    {
+      "source_id": "saudi_spa",
+      "name": "Saudi Press Agency",
+      "domain": "spa.gov.sa",
+      "homepage": "https://spa.gov.sa/",
+      "source_type": "Government Statement",
+      "country": "Saudi Arabia",
+      "routes": [
+        "government_military"
+      ],
+      "collection_method": "official_metadata_then_permission_gated_document",
+      "terms_url": "https://spa.gov.sa/",
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "political_neutrality": "not_assumed",
+      "access_status": "untested",
+      "independence_status": "unknown",
+      "origin_group": "saudi_spa",
+      "accessibility_review": {
+        "source_id": "saudi_spa",
+        "source_name": "Saudi Press Agency",
+        "url": "https://spa.gov.sa/",
+        "status": "head_only_no_content_license_implied",
+        "content_rights": "unknown",
+        "http_status": 200
+      }
+    },
+    {
+      "source_id": "israel_government",
+      "name": "Israel Government",
+      "domain": "www.gov.il",
+      "homepage": "https://www.gov.il/",
+      "source_type": "Government Statement",
+      "country": "Israel",
+      "routes": [
+        "government_political"
+      ],
+      "collection_method": "official_metadata_then_permission_gated_document",
+      "terms_url": "https://www.gov.il/",
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "political_neutrality": "not_assumed",
+      "access_status": "untested",
+      "independence_status": "unknown",
+      "origin_group": "israel_government",
+      "accessibility_review": {
+        "source_id": "israel_government",
+        "source_name": "Israel Government",
+        "url": "https://www.gov.il/",
+        "status": "robots_disallowed_or_unverified",
+        "content_rights": "unknown"
+      }
+    },
+    {
+      "source_id": "reuters",
+      "name": "Reuters",
+      "domain": "www.reuters.com",
+      "homepage": "https://www.reuters.com/",
+      "source_type": "Wire Service Report",
+      "country": null,
+      "routes": [
+        "wire_and_open_news"
+      ],
+      "collection_method": "official_metadata_then_permission_gated_document",
+      "terms_url": "https://www.reuters.com/",
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "political_neutrality": "not_assumed",
+      "access_status": "untested",
+      "independence_status": "unknown",
+      "origin_group": "reuters",
+      "accessibility_review": {
+        "source_id": "reuters",
+        "source_name": "Reuters",
+        "url": "https://www.reuters.com/",
+        "status": "robots_disallowed_or_unverified",
+        "content_rights": "unknown"
+      }
+    },
+    {
+      "source_id": "ap",
+      "name": "Associated Press",
+      "domain": "apnews.com",
+      "homepage": "https://apnews.com/",
+      "source_type": "Wire Service Report",
+      "country": null,
+      "routes": [
+        "wire_and_open_news"
+      ],
+      "collection_method": "official_metadata_then_permission_gated_document",
+      "terms_url": "https://apnews.com/",
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "political_neutrality": "not_assumed",
+      "access_status": "untested",
+      "independence_status": "unknown",
+      "origin_group": "ap",
+      "accessibility_review": {
+        "source_id": "ap",
+        "source_name": "Associated Press",
+        "url": "https://apnews.com/",
+        "status": "head_only_no_content_license_implied",
+        "content_rights": "unknown",
+        "http_status": 403
+      }
+    },
+    {
+      "source_id": "wikinews",
+      "name": "Wikinews",
+      "domain": "en.wikinews.org",
+      "homepage": "https://en.wikinews.org/",
+      "source_type": "Other",
+      "country": null,
+      "routes": [
+        "wire_and_open_news"
+      ],
+      "collection_method": "official_metadata_then_permission_gated_document",
+      "terms_url": "https://en.wikinews.org/wiki/Wikinews:Copyright",
+      "processing_permission": "unknown",
+      "storage_permission": "unknown",
+      "external_api_permission": "unknown",
+      "political_neutrality": "not_assumed",
+      "access_status": "untested",
+      "independence_status": "unknown",
+      "origin_group": "wikinews",
+      "body_processing_permission": "allowed",
+      "body_storage_permission": "allowed",
+      "required_license_marker": "creativecommons.org/licenses/by/4.0",
+      "license_scope": "Wikinews text published after 2024-12-16; preserve attribution and exclude images/third-party exceptions",
+      "accessibility_review": {
+        "source_id": "wikinews",
+        "source_name": "Wikinews",
+        "url": "https://en.wikinews.org/",
+        "status": "head_only_no_content_license_implied",
+        "content_rights": "unknown",
+        "http_status": 301
+      }
+    }
+  ],
+  "reliefweb": {
+    "enabled": false,
+    "reason": "Approved appname absent; original document reuse permission must be checked independently.",
+    "docs_url": "https://apidoc.reliefweb.int/",
+    "limits_url": "https://apidoc.reliefweb.int/read/response/",
+    "max_entries_per_call": 1000,
+    "max_calls_per_day_official": 10000,
+    "phase06_max_requests": 10,
+    "api_key_for_read": "not documented as required; approved appname required",
+    "body_field": "body / body-html when requested",
+    "date_original_vs_created": "date.original is publisher date; date.created is ReliefWeb entry date",
+    "cost": "No calls made; no billing or recharge configured; public documentation has no metered read price listed."
+  },
+  "local_metadata_policy": {
+    "headline_processing": "Explicit user authorization for existing project input only; publisher licence remains unconfirmed.",
+    "new_text_default": "Do not persist, locally analyze or externally transmit newly fetched unknown-permission content.",
+    "rss_description_scope": "Previously reviewed JPost RSS descriptions only; not full-article or external-API permission."
+  }
+}

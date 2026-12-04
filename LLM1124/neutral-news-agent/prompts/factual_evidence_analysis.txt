@@ -1,0 +1,5 @@
+Use only authorized, event-related document contents; metadata and search-service summaries are not document body evidence.
+Extract literal fact candidates, attributed claims, context and timeline only where supported by evidence IDs.
+Government statements are attributed claims; a document containing a claim does not establish the claim's truth.
+Do not independently verify facts, invent contradictions, merge unrelated humanitarian reports or generate a neutral narrative.
+If content or permission is insufficient return insufficient_evidence with empty candidates and explicit uncertainty.

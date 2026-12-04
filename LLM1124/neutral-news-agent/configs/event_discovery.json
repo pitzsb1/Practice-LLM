@@ -1,0 +1,16 @@
+{
+  "selected_threshold": 0.70,
+  "selection_status": "provisional_for_this_collected_sample_not_validated_optimum",
+  "selection_rationale": "실제 기사 46건의 임계값 비교에서 0.55~0.65는 다기사 군집 2개, 0.70~0.80은 1개였다. NPR과 Al Jazeera의 파키스탄 병력 사우디 파견 보도는 의미 유사도 0.953, 개선 결합 점수 0.819로 유지됐다. 동일 BBC의 가자 보안 책임자 피살 두 제목은 점수 0.686이나 제목만으로 동일 피해자·발생일을 확정하기 어려워 분리했다. 이를 반영해 0.70을 이번 실험의 보수적 초기값으로 선택했다. 사람의 정답 라벨이나 별도 검증 집합이 없으므로 최적 임계값 또는 정확도 개선으로 주장하지 않는다.",
+  "semantic_weight": 0.8,
+  "tfidf_weight": 0.2,
+  "maximum_publication_gap_hours": 72,
+  "linkage": "complete",
+  "gold_labels_available": false,
+  "ranking_weights": {
+    "source_diversity": 0.30,
+    "country_diversity": 0.25,
+    "recency": 0.25,
+    "coherence": 0.20
+  }
+}

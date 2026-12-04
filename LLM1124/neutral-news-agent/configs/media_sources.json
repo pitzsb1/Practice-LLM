@@ -1,0 +1,12 @@
+{
+  "sources": [
+    {"media_id": "israel_times_of_israel", "name": "The Times of Israel", "country": "Israel", "domain": "timesofisrael.com", "language": "en", "source_type": "digital_news", "role": "perspective_analysis", "access_status": "untested", "enabled": true},
+    {"media_id": "us_the_hill", "name": "The Hill", "country": "United States", "domain": "thehill.com", "language": "en", "source_type": "newspaper", "role": "perspective_analysis", "access_status": "untested", "enabled": true},
+    {"media_id": "palestine_wafa", "name": "WAFA", "country": "Palestine", "domain": "wafa.ps", "language": "en", "source_type": "news_agency", "role": "perspective_analysis", "access_status": "untested", "enabled": true},
+    {"media_id": "saudi_arab_news", "name": "Arab News", "country": "Saudi Arabia", "domain": "arabnews.com", "language": "en", "source_type": "newspaper", "role": "perspective_analysis", "access_status": "untested", "enabled": true},
+    {"media_id": "turkey_hurriyet_daily_news", "name": "Hürriyet Daily News", "country": "Turkey", "domain": "hurriyetdailynews.com", "language": "en", "source_type": "newspaper", "role": "perspective_analysis", "access_status": "untested", "enabled": true},
+    {"media_id": "reuters", "name": "Reuters", "country": "United Kingdom", "domain": "reuters.com", "language": "en", "source_type": "news_agency", "role": "cross_verification", "access_status": "untested", "enabled": true},
+    {"media_id": "associated_press", "name": "Associated Press", "country": "United States", "domain": "apnews.com", "language": "en", "source_type": "news_agency", "role": "cross_verification", "access_status": "untested", "enabled": true}
+  ],
+  "notes": "Country indicates the configured source context, not a uniform political position. language is the intended English service. Access remains untested until separately verified; web-search discovery does not prove full-article access."
+}

@@ -1,0 +1,34 @@
+# Credentials and local environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Python, Jupyter and OS caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+.Rhistory
+
+# Raw articles and research data with unconfirmed redistribution rights
+data/raw/
+data/processed/
+data/evaluation/
+references/framing-bias-metric/
+references/framing_bias_datasets/
+references/NeuS.pdf
+
+# Local results and logs
+outputs/
+
+# Local secrets, logs and temporary files
+.streamlit/secrets.toml
+.venv-before-move/
+.venv-relocating/
+/.publication-backup/
+*.log
+*.tmp
+*.swp

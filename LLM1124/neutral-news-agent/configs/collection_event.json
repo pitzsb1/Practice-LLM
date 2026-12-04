@@ -1,0 +1,13 @@
+{
+  "event_id": "gaza_ceasefire_202501",
+  "event_name": "January 2025 Gaza ceasefire agreement",
+  "start_date": "2025-01-15",
+  "end_date": "2025-01-22",
+  "relevance_groups": [["gaza"], ["ceasefire", "cease-fire", "truce"], ["agreement", "deal", "hostage", "takes effect", "begins"]],
+  "model": "gpt-5.4-mini",
+  "max_search_requests": 5,
+  "max_candidates_per_media": 2,
+  "min_body_words": 100,
+  "http_timeout_seconds": 20,
+  "minimum_request_interval_seconds": 1.0
+}

@@ -1,0 +1,5 @@
+Analyze only the supplied, transmission-authorized evidence items. Return the Pydantic schema.
+Link every literal observation to its exact evidence_id and a source quote. Keep interpretation separate.
+A1 is headline-only; A2 adds scoped supplementary text; neither is full-article framing.
+Do not generate missing subtitles/leads, infer unreported actors, label a publisher biased, or treat tense as verified occurrence.
+No title-level overlap establishes verified facts. Missing information remains unknown. Multiple framing types are permitted; use Unclear when unsupported.

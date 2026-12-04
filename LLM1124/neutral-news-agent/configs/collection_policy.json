@@ -1,0 +1,52 @@
+{
+  "default_storage_permission": "unconfirmed",
+  "notes": "robots.txt permission is not a copyright license. No full article body is persisted without reviewed permission applicable to this use. Network access restrictions are not bypassed. Homepage/terms checks may fail; those failures are recorded.",
+  "sources": {
+    "israel_times_of_israel": {
+      "homepage": "https://www.timesofisrael.com/",
+      "terms_url": "https://www.timesofisrael.com/terms/",
+      "storage_permission": "unconfirmed",
+      "review_note": "Official terms permit personal noncommercial use but prohibit other reuse without permission. Permission for a reusable research dataset has not been established.",
+      "reviewed_at": "2026-11-29"
+    },
+    "us_the_hill": {
+      "homepage": "https://thehill.com/",
+      "terms_url": null,
+      "storage_permission": "unconfirmed",
+      "review_note": "Official terms could not be verified in initial browser check. Discover an actual terms link from the homepage if accessible; do not guess a URL."
+    },
+    "palestine_wafa": {
+      "homepage": "https://english.wafa.ps/",
+      "terms_url": null,
+      "storage_permission": "unconfirmed",
+      "review_note": "Official English homepage states all rights reserved. No explicit full-text storage permission found.",
+      "publication_date_rules": [
+        {
+          "xpath": "//span[contains(concat(\" \",normalize-space(@class),\" \"),\" meta-itemin \") and contains(concat(\" \",normalize-space(@class),\" \"),\" date \")]",
+          "format": "%d/%B/%Y %I:%M %p",
+          "basis": "Unique publication date in actual article header; related-story and weather dates excluded."
+        }
+      ]
+    },
+    "saudi_arab_news": {
+      "homepage": "https://www.arabnews.com/",
+      "terms_url": "https://www.arabnews.com/node/51204",
+      "storage_permission": "unconfirmed",
+      "review_note": "Official Terms of Use contains restrictions on copying without ownership or license. No permission for storing full articles as a dataset established.",
+      "reviewed_at": "2026-11-29"
+    },
+    "turkey_hurriyet_daily_news": {
+      "homepage": "https://www.hurriyetdailynews.com/",
+      "terms_url": null,
+      "storage_permission": "unconfirmed",
+      "review_note": "Official homepage has copyright notice and privacy link, but full-text dataset storage permission was not established.",
+      "publication_date_rules": [
+        {
+          "xpath": "//li[contains(concat(\" \",normalize-space(@class),\" \"),\" date \")]",
+          "format": "%B %d %Y %H:%M:%S",
+          "basis": "Unique visible article-header date, verified against actual page markup."
+        }
+      ]
+    }
+  }
+}
